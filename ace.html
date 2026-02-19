@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arya | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <style>
+        html { transition: background-color 0.3s, color 0.3s; scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        .mono { font-family: 'Fira Code', monospace; }
+        .glass { 
+            background: rgba(120, 120, 120, 0.05); 
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(120, 120, 120, 0.1); 
+            transition: all 0.3s ease;
+        }
+        .dark .glass { 
+            background: rgba(255, 255, 255, 0.03); 
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+        }
+        .glass:hover { transform: translateY(-4px); border-color: #3b82f6; }
+    </style>
+</head>
+<body class="bg-white text-zinc-900 dark:bg-[#0a0a0a] dark:text-[#ededed] p-6 md:p-12 lg:p-24">
+
+    <div class="fixed top-8 right-8 z-50">
+        <button onclick="toggleTheme()" class="glass p-3 rounded-full hover:scale-110 active:scale-95 shadow-lg">
+            <span id="theme-icon" class="text-xl">🌙</span>
+        </button>
+    </div>
+
+    <div class="max-w-4xl mx-auto space-y-32">
+        
+        <section id="basics" class="min-h-[60vh] flex flex-col justify-center">
+            <p class="mono text-blue-500 dark:text-blue-400 mb-4">// 01. Introduction</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Hi, I'm <span class="text-blue-500">Arya</span>.</h1>
+            <p class="text-xl text-zinc-600 dark:text-zinc-400 leading-relaxed max-w-2xl">
+                I’m a 22-year-old Maharashtrian who has called <span class="text-zinc-900 dark:text-white">Bangalore</span> home my whole life. 
+                Currently finishing my <span class="text-zinc-900 dark:text-white">CS degree</span> and ready to graduate.
+            </p>
+        </section>
+
+        <section id="beliefs" class="space-y-8">
+            <p class="mono text-blue-500 dark:text-blue-400">// 02. What I Believe In</p>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glass p-8 rounded-lg">
+                    <h3 class="font-bold text-lg mb-2 text-blue-500 italic">Simple Interactions</h3>
+                    <p class="text-zinc-500 dark:text-zinc-400 text-sm">Straightforward. No fluff.</p>
+                </div>
+                <div class="glass p-8 rounded-lg">
+                    <h3 class="font-bold text-lg mb-2 text-blue-500 italic">Quantifiable Tasks</h3>
+                    <p class="text-zinc-500 dark:text-zinc-400 text-sm">Turning the abstract into measurable metrics.</p>
+                </div>
+                <div class="glass p-8 rounded-lg">
+                    <h3 class="font-bold text-lg mb-2 text-blue-500 italic">Genuine Action</h3>
+                    <p class="text-zinc-500 dark:text-zinc-400 text-sm">Total authenticity in everything I do.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="likes" class="space-y-8">
+            <p class="mono text-blue-500 dark:text-blue-400">// 03. Interests</p>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-12">
+                    <div class="group">
+                        <h3 class="text-2xl font-bold italic group-hover:text-blue-500 transition-colors">Analysis > The Game</h3>
+                        <p class="text-zinc-500 dark:text-zinc-400 mt-2">Deep dives into sports strategy and statistical breakdowns.</p>
+                    </div>
+                    <div class="group">
+                        <h3 class="text-2xl font-bold group-hover:text-blue-500 transition-colors">Culinary Experiments</h3>
+                        <p class="text-zinc-500 dark:text-zinc-400 mt-2">Finding therapy in the kitchen and making things from scratch.</p>
+                    </div>
+                    <div class="group">
+                        <h3 class="text-2xl font-bold group-hover:text-blue-500 transition-colors">Hidden Gems</h3>
+                        <p class="text-zinc-500 dark:text-zinc-400 mt-2">Hunting for tucked-away cafes that most people miss.</p>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="space-y-2">
+                        <img src="cooking.jpeg" alt="Cooking" class="rounded-lg glass aspect-video object-cover hover:scale-[1.02] transition-transform duration-300 shadow-xl">
+                        <p class="mono text-[10px] text-zinc-500 text-right">img_01: kitchen_experiments</p>
+                    </div>
+                    <div class="space-y-2">
+                        <img src="coz.png" alt="Cozy Cafe" class="rounded-lg glass aspect-video object-cover hover:scale-[1.02] transition-transform duration-300 shadow-xl bg-zinc-800/50">
+                        <p class="mono text-[10px] text-zinc-500 text-right">img_02: bangalore_hidden_gem</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="operate" class="pb-20">
+            <p class="mono text-blue-500 dark:text-blue-400">// 04. How I Operate</p>
+            <div class="mt-8 space-y-12">
+                <div class="flex items-start space-x-6 glass p-6 rounded-xl">
+                    <span class="mono text-blue-500 font-bold">01</span>
+                    <p class="text-lg"><span class="font-bold">Late Peak:</span> I don't do early mornings. My best output happens once the city settles in.</p>
+                </div>
+                <div class="flex items-start space-x-6 glass p-6 rounded-xl">
+                    <span class="mono text-blue-500 font-bold">02</span>
+                    <p class="text-lg"><span class="font-bold">Blueprint Required:</span> My creativity is minimal. Give me clear examples and guidelines to execute.</p>
+                </div>
+                <div class="flex items-start space-x-6 glass p-6 rounded-xl">
+                    <span class="mono text-blue-500 font-bold">03</span>
+                    <p class="text-lg"><span class="font-bold">Resourceful:</span> I work quietly and leverage every tool available to solve a problem.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="mono text-xs text-zinc-500 border-t border-zinc-200 dark:border-zinc-800 pt-8 text-center">
+            &copy; 2026 Arya // Built for the informal activity.
+        </footer>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const htmlElement = document.documentElement;
+            const icon = document.getElementById('theme-icon');
+            htmlElement.classList.toggle('dark');
+            icon.innerText = htmlElement.classList.contains('dark') ? '🌙' : '☀️';
+        }
+    </script>
+</body>
+</html>
